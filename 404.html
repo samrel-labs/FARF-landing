@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#6366f1" />
+
+<title>صفحه پیدا نشد | فرنام اندیشان راه فردا</title>
+<meta name="description" content="صفحه‌ای که به دنبال آن هستید پیدا نشد." />
+<meta name="robots" content="noindex, follow" />
+<link rel="canonical" href="https://farnamandish.ir/404.html" />
+
+<link rel="icon" type="image/png" href="images/favicon.png" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap" rel="stylesheet" />
+
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem('farnam-theme');
+      if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+      var l = localStorage.getItem('farnam-lang') || 'fa';
+      document.documentElement.lang = l;
+      document.documentElement.dir = (l === 'ar' || l === 'fa') ? 'rtl' : 'ltr';
+    } catch (e) {}
+  })();
+</script>
+
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body class="page-404">
+
+<!-- آیکون‌های ضروری -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a15 15 0 0 1 0 18a15 15 0 0 1 0-18z"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><polyline points="12 5 19 12 12 19"/></symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><polyline points="5 12 12 5 19 12"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8"/><path d="M5 10v10a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1V10"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></symbol>
+</svg>
+
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+<!-- ==================== NAVBAR (همان نوار اصلی) ==================== -->
+<header class="navbar" id="navbar">
+  <div class="container navbar__inner">
+    <a href="index.html" class="brand" aria-label="Farnam Andishan">
+      <span class="brand__mark" aria-hidden="true">
+        <img class="brand__logo" src="images/logo.png" alt="" onload="this.parentElement.classList.add('has-logo')" onerror="this.remove()" />
+        <span class="brand__letter">ف</span>
+      </span>
+      <span class="brand__text">
+        <strong data-i18n="brand.short">فرنام</strong>
+        <small data-i18n="brand.tagline">اندیشان راه فردا</small>
+      </span>
+    </a>
+
+    <div class="navbar__actions">
+      <div class="lang" id="langSwitch">
+        <button class="lang__btn" id="langBtn" aria-haspopup="listbox" aria-expanded="false">
+          <svg class="icon icon--sm" aria-hidden="true"><use href="#i-globe"/></svg>
+          <span id="langCurrent">FA</span>
+          <svg class="icon icon--xs lang__chev" aria-hidden="true"><use href="#i-chevron"/></svg>
+        </button>
+        <div class="lang__menu" id="langMenu" role="listbox">
+          <button class="lang__item" data-lang="fa" role="option">🇮🇷 فارسی</button>
+          <button class="lang__item" data-lang="en" role="option">🇬🇧 English</button>
+          <button class="lang__item" data-lang="ar" role="option">🇸🇦 العربية</button>
+          <button class="lang__item" data-lang="zh" role="option">🇨🇳 中文</button>
+        </div>
+      </div>
+
+      <button class="icon-btn" id="themeBtn" aria-label="Toggle theme">
+        <svg class="icon icon--sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        <svg class="icon icon--moon" aria-hidden="true"><use href="#i-moon"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ==================== 404 CONTENT ==================== -->
+<main class="err-wrap">
+  <div class="err-bg" aria-hidden="true">
+    <span class="err-blob err-blob--1"></span>
+    <span class="err-blob err-blob--2"></span>
+    <span class="err-blob err-blob--3"></span>
+  </div>
+
+  <div class="err-content">
+    <div class="err-code" aria-hidden="true">
+      <span>4</span>
+      <span class="err-code__zero">
+        <span class="err-orbit err-orbit--1"></span>
+        <span class="err-orbit err-orbit--2"></span>
+        <span class="err-orbit__dot"></span>
+      </span>
+      <span>4</span>
+    </div>
+
+    <h1 class="err-title reveal">
+      <span data-i18n="err.title1">این صفحه در مدار ما نیست</span>
+      <span class="grad-text" data-i18n="err.title2">شاید در راه فردا باشد</span>
+    </h1>
+
+    <p class="err-desc reveal" style="--d:.08s" data-i18n="err.desc"></p>
+
+    <div class="err-actions reveal" style="--d:.16s">
+      <a href="index.html" class="btn btn--primary">
+        <svg class="icon icon--sm" aria-hidden="true"><use href="#i-home"/></svg>
+        <span data-i18n="err.home">بازگشت به خانه</span>
+      </a>
+      <a href="index.html#contact" class="btn btn--ghost" data-i18n="err.contact">گزارش لینک خراب</a>
+    </div>
+
+    <div class="err-suggest reveal" style="--d:.24s">
+      <span class="err-suggest__label" data-i18n="err.suggest"></span>
+      <div class="err-suggest__links">
+        <a href="index.html#services" data-i18n="nav.services"></a>
+        <a href="index.html#products" data-i18n="nav.products"></a>
+        <a href="index.html#careers" data-i18n="nav.careers"></a>
+        <a href="index.html#contact" data-i18n="nav.contact"></a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<script src="js/translations.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

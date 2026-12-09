@@ -1,0 +1,9 @@
+# Farnam Andishan Rahe Farda
+# https://farnamandish.ir
+
+User-agent: *
+Allow: /
+Disallow: /404.html
+
+# Sitemap
+Sitemap: https://farnamandish.ir/sitemap.xml
